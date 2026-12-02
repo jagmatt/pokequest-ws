@@ -1,10 +1,10 @@
-package com.epsi.b3;
+package com.epsi.pokequest;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class B3ApplicationTests {
+class PokeQuestApplicationTests {
 
 	@Test
 	void contextLoads() {

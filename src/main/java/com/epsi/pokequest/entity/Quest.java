@@ -1,7 +1,7 @@
-package com.epsi.b3.entity;
+package com.epsi.pokequest.entity;
 
-import com.epsi.b3.enums.Difficulty;
-import com.epsi.b3.enums.QuestStatus;
+import com.epsi.pokequest.enums.Difficulty;
+import com.epsi.pokequest.enums.QuestStatus;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.NoArgsConstructor;

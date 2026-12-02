@@ -1,4 +1,4 @@
-package com.epsi.b3.entity;
+package com.epsi.pokequest.entity;
 
 import jakarta.persistence.*;
 import lombok.*;

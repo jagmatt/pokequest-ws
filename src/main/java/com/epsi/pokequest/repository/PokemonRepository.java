@@ -1,6 +1,6 @@
-package com.epsi.b3.repository;
+package com.epsi.pokequest.repository;
 
-import com.epsi.b3.entity.Pokemon;
+import com.epsi.pokequest.entity.Pokemon;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

@@ -1,8 +1,8 @@
-package com.epsi.b3.repository;
+package com.epsi.pokequest.repository;
 
-import com.epsi.b3.entity.Quest;
-import com.epsi.b3.enums.Difficulty;
-import com.epsi.b3.enums.QuestStatus;
+import com.epsi.pokequest.entity.Quest;
+import com.epsi.pokequest.enums.Difficulty;
+import com.epsi.pokequest.enums.QuestStatus;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

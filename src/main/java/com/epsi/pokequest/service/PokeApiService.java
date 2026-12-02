@@ -1,6 +1,6 @@
-package com.epsi.b3.service;
+package com.epsi.pokequest.service;
 
-import com.epsi.b3.dto.PokeApiPokemonDTO;
+import com.epsi.pokequest.dto.PokeApiPokemonDTO;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.web.reactive.function.client.WebClient;

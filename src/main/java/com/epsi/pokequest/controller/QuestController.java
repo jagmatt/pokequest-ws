@@ -1,10 +1,10 @@
-package com.epsi.b3.controller;
+package com.epsi.pokequest.controller;
 
 
-import com.epsi.b3.entity.Quest;
-import com.epsi.b3.enums.Difficulty;
-import com.epsi.b3.enums.QuestStatus;
-import com.epsi.b3.service.QuestService;
+import com.epsi.pokequest.entity.Quest;
+import com.epsi.pokequest.enums.Difficulty;
+import com.epsi.pokequest.enums.QuestStatus;
+import com.epsi.pokequest.service.QuestService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;

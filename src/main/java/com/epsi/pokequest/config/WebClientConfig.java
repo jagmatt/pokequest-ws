@@ -1,4 +1,4 @@
-package com.epsi.b3.config;
+package com.epsi.pokequest.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

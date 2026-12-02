@@ -1,7 +1,7 @@
-package com.epsi.b3.controller;
+package com.epsi.pokequest.controller;
 
-import com.epsi.b3.entity.Pokemon;
-import com.epsi.b3.service.PokemonService;
+import com.epsi.pokequest.entity.Pokemon;
+import com.epsi.pokequest.service.PokemonService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

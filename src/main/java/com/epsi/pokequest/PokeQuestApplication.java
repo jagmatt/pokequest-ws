@@ -1,13 +1,13 @@
-package com.epsi.b3;
+package com.epsi.pokequest;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class B3Application {
+public class PokeQuestApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(B3Application.class, args);
+		SpringApplication.run(PokeQuestApplication.class, args);
 	}
 
 }

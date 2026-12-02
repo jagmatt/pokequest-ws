@@ -1,4 +1,4 @@
-package com.epsi.b3.dto;
+package com.epsi.pokequest.dto;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
 

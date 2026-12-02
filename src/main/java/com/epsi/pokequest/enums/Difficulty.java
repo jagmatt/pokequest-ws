@@ -1,4 +1,4 @@
-package com.epsi.b3.enums;
+package com.epsi.pokequest.enums;
 
 public enum Difficulty {
     EASY,

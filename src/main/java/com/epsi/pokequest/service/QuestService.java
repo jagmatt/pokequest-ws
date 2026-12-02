@@ -1,11 +1,11 @@
-package com.epsi.b3.service;
+package com.epsi.pokequest.service;
 
-import com.epsi.b3.entity.Pokemon;
-import com.epsi.b3.entity.Quest;
-import com.epsi.b3.enums.Difficulty;
-import com.epsi.b3.enums.QuestStatus;
-import com.epsi.b3.repository.PokemonRepository;
-import com.epsi.b3.repository.QuestRepository;
+import com.epsi.pokequest.entity.Pokemon;
+import com.epsi.pokequest.entity.Quest;
+import com.epsi.pokequest.enums.Difficulty;
+import com.epsi.pokequest.enums.QuestStatus;
+import com.epsi.pokequest.repository.PokemonRepository;
+import com.epsi.pokequest.repository.QuestRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
