@@ -38,7 +38,7 @@ public class Quest {
     @Column(name = "reward_points", nullable = false)
     private Integer rewardPoints;
 
-    @ManyToMany
+    @ManyToMany(fetch = FetchType.EAGER)
     @JoinTable(
             name = "quest_pokemon",
             joinColumns = @JoinColumn(name = "quest_id"),
